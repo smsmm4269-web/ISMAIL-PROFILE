@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ismail's Advantages and Disadvantages</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    color:white;
+    text-align:center;
+    animation:bcg 11s infinite;
+    min-height:100vh;
+    padding:20px;
+}
+
+@keyframes bcg{
+    0%{background:#0F172A;}
+    25%{background:#1E3A8A;}
+    50%{background:#2563EB;}
+    75%{background:#1E40AF;}
+    100%{background:#0F172A;}
+}
+
+h1{
+    margin-bottom:30px;
+}
+
+.advan,
+.disadvan,
+.foods,
+.contact{
+    width:90%;
+    max-width:700px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+
+    text-align:left;
+}
+
+.disadvan{
+    text-align:right;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+.contact{
+    text-align:center;
+}
+
+input{
+    width:90%;
+    max-width:400px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+    margin-bottom:15px;
+}
+
+button{
+    width:90%;
+    max-width:400px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:aqua;
+    cursor:pointer;
+    transition:.4s;
+}
+
+button:hover{
+    background:aquamarine;
+    transform:scale(1.03);
+}
+
+@media(max-width:768px){
+
+    .advan,
+    .disadvan,
+    .foods,
+    .contact{
+        width:95%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Ismail's Advantages and Disadvantages</h1>
+
+<div class="advan">
+    <h2>ADVANTAGES</h2>
+
+    1. Loves to help
+    <br><br>
+
+    2. Doesn't like to refuse anyone's request
+    <br><br>
+
+    3. Doesn't like to pressure anyone
+    <br><br>
+
+    4. Ambitious
+    <br><br>
+
+    5. Obedient
+    <br><br>
+
+    6. Good reputation
+    <br><br>
+
+    7. Honest
+    <br><br>
+
+    8. Maintains prayer
+</div>
+
+<div class="disadvan">
+    <h2>DISADVANTAGES</h2>
+
+    1. The problem is with everyone
+</div>
+
+<div class="foods">
+    <h2>Favorite Foods</h2>
+
+    1. Umm Ali
+    <br><br>
+
+    2. Koshari
+    <br><br>
+
+    3. Grilled Meats
+    <br><br>
+
+    4. All Kinds of Fruit
+    <br><br>
+
+    5. Any Lemon or Pomegranate Soda
+</div>
+
+<div class="contact">
+    <h2>Send Message to WhatsApp</h2>
+
+    <input
+        type="text"
+        id="message"
+        placeholder="Write your message here..."
+    >
+
+    <br>
+
+    <button onclick="sendWhatsApp()">
+        Send to WhatsApp
+    </button>
+</div>
+
+<script>
+function sendWhatsApp(){
+
+    let msg = document.getElementById("message").value.trim();
+
+    if(msg === ""){
+        alert("Please write a message");
+        return;
+    }
+
+    let phone = "201040848360";
+
+    let url =
+    "https://wa.me/" +
+    phone +
+    "?text=" +
+    encodeURIComponent(msg);
+
+    window.location.href = url;
+}
+</script>
+
+</body>
+</html>
